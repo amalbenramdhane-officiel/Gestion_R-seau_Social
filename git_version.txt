@@ -1,4 +1,9 @@
 My first Git test!
 I am learning Git with VS Code.
+<<<<<<< HEAD
 hello amal je t aime beaucoup sahebti 
 haya nora9dou
+=======
+hello amal je t aime beaucoup sahebti
+je t'aime la nuita
+>>>>>>> c4394ee960b2bc97098c3b8514740bf83e55574f
